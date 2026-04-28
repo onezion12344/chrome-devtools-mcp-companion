@@ -1,0 +1,6 @@
+{
+  "name": "com.chrome.devtools.mcp.companion",
+  "description": "Chrome DevTools MCP Companion - Native Host",
+  "path": "/usr/local/bin/chrome-devtools-mcp-host",
+  "type": "stdio"
+}
